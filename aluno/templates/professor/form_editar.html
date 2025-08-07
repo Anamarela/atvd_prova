@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block center %}
+    <h2>Edição de Professor</h2>
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label for="Nome" class="form-label">Nome</label>
+            {{ form.nome }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Email" class="form-label">E-mail</label>
+            {{ form.email }}
+        </div>
+
+        <div class="mb-3">
+            <label for="CPF" class="form-label">CPF</label>
+            {{ form.cpf }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Foto" class="form-label">Foto</label>
+            {{ form.foto }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Telefone" class="form-label">Telefone</label>
+            {{ form.telefone }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Especialidade" class="form-label">Especialidade</label>
+            {{ form.especialidade }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Data Nascimento" class="form-label">Data Nascimento</label>
+            {{ form.data_nascimento }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Salário" class="form-label">Salario</label>
+            {{ form.salario }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Data Contratação" class="form-label">Data Contratação</label>
+            {{ form.data_contratacao }}
+        </div>
+
+        <div class="mb-3">
+            <label for="Ativo" class="form-label">Ativo</label>
+            {{ form.ativo }}
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+{% endblock %}
